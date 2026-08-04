@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Study Corner - Princess Mendoza,Cyril Jane JUntilla</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+        }
+
+        /* ========== PART I: Sticky Header ========== */
+        .sticky-header {
+            position: sticky;
+            top: 0;
+            background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+            color: white;
+            padding: 18px 30px;
+            font-size: 22px;
+            font-weight: bold;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            z-index: 999;
+            border-radius: 0 0 12px 12px;
+        }
+
+        body {
+            background-color: #f0f4f8;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .section-title {
+            margin: 40px 0 20px;
+            color: #1e293b;
+            font-size: 24px;
+            border-left: 5px solid #3b82f6;
+            padding-left: 12px;
+        }
+
+        /* ========== PART II: Relative + Absolute Positioning ========== */
+        .study-desk {
+            position: relative;
+            width: 90%;
+            height: 450px;
+            margin: 0 auto;
+            background: linear-gradient(180deg, #92400e, #b45309);
+            border-radius: 14px;
+            box-shadow: 0 18px 35px rgba(0,0,0,0.4);
+        }
+        .desk-leg {
+            position: absolute;
+            bottom: -60px;
+            width: 25px;
+            height: 60px;
+            background: #78350f;
+        }
+        .leg-left { left: 60px; }
+        .leg-right { right: 60px; }
+
+        /* Objects with absolute positioning & z-index */
+        .laptop {
+            position: absolute;
+            width: 190px;
+            height: 125px;
+            background: linear-gradient(145deg, #1f2937, #374151);
+            border-radius: 10px;
+            left: 90px;
+            top: 70px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+            z-index: 10;
+            transition: transform 0.3s ease;
+        }
+        .laptop:hover { transform: translateY(-5px); }
+
+        .coffee-cup {
+            position: absolute;
+            width: 65px;
+            height: 75px;
+            background: #ffffff;
+            border: 3px solid #cbd5e1;
+            border-radius: 0 0 20px 20px;
+            right: 130px;
+            top: 190px;
+            box-shadow: 0 8px 15px rgba(0,0,0,0.3);
+            z-index: 20;
+        }
+        .coffee-cup::before {
+            content: '';
+            position: absolute;
+            right: -14px;
+            top: 18px;
+            width: 16px;
+            height: 32px;
+            border: 3px solid #cbd5e1;
+            border-left: none;
+            border-radius: 0 14px 14px 0;
+        }
+
+        .notebook {
+            position: absolute;
+            width: 150px;
+            height: 110px;
+            background: linear-gradient(135deg, #fbbf24, #f59e0b);
+            border-radius: 6px 14px 14px 6px;
+            left: 300px;
+            top: 160px;
+            box-shadow: 0 8px 18px rgba(0,0,0,0.4);
+            z-index: 5;
+        }
+        .notebook::before {
+            content: '';
+            position: absolute;
+            left: 12px;
+            top: 12px;
+            width: 2px;
+            height: 85px;
+            background: #ea580c;
+        }
+
+        .desk-lamp {
+            position: absolute;
+            width: 85px;
+            height: 170px;
+            right: 70px;
+            top: 45px;
+            z-index: 15;
+        }
+        .lamp-base {
+            position: absolute;
+            bottom: 0;
+            width: 55px;
+            height: 16px;
+            background: #1f2937;
+            border-radius: 5px;
+            left: 15px;
+        }
+        .lamp-arm {
+            position: absolute;
+            bottom: 16px;
+            left: 35px;
+            width: 7px;
+            height: 75px;
+            background: #4b5563;
+        }
+        .lamp-head {
+            position: absolute;
+            top: 0;
+            left: 12px;
+            width: 62px;
+            height: 42px;
+            background: #fef3c7;
+            border-radius: 50% 50% 12% 12%;
+            box-shadow: 0 0 30px #fef08a;
+        }
+
+        /* ========== PART III: Float Layout ========== */
+        .float-wrapper {
+            overflow: hidden;
+            width: 90%;
+            margin: 0 auto;
+        }
+        .float-left-col {
+            float: left;
+            width: 48%;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            border: 2px solid #e2e8f0;
+        }
+        .float-right-col {
+            float: right;
+            width: 48%;
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            border: 2px solid #e2e8f0;
+        }
+        .float-wrapper h3 {
+            color: #2563eb;
+            margin-bottom: 12px;
+        }
+
+        /* ========== PART IV: Z-Index Challenge ========== */
+        .z-container {
+            position: relative;
+            height: 320px;
+            width: 500px;
+            margin: 0 auto;
+            background: #e2e8f0;
+            border-radius: 12px;
+            box-shadow: inset 0 0 12px rgba(0,0,0,0.1);
+        }
+        .z-box {
+            position: absolute;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+        }
+        .box-1 {
+            width: 180px;
+            height: 180px;
+            background: #ef4444;
+            top: 40px;
+            left: 40px;
+            z-index: 1;
+        }
+        .box-2 {
+            width: 220px;
+            height: 150px;
+            background: #10b981;
+            top: 70px;
+            left: 120px;
+            z-index: 5;
+        }
+        .box-3 {
+            width: 160px;
+            height: 200px;
+            background: #8b5cf6;
+            top: 20px;
+            left: 180px;
+            z-index: 10;
+        }
+        .z-note {
+            text-align: center;
+            margin-top: 15px;
+            font-style: italic;
+            color: #475569;
+        }
+
+        /* ========== Spacer for Sticky Header Test ========== */
+        .scroll-spacer {
+            height: 700px;
+            background: linear-gradient(to bottom, #f0f4f8, #cbd5e1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #94a3b8;
+            font-size: 28px;
+            border-radius: 12px;
+            margin: 30px auto;
+            width: 90%;
+        }
+    </style>
+</head>
+<body>
+    <!-- PART I: Sticky Header -->
+    <header class="sticky-header">
+        📖 My Study Corner | [Princess Mendoza,Cyril Juntilla]
+    </header>
+
+    <!-- PART II: Relative + Absolute -->
+    <h2 class="section-title">Part II: Positioned Study Desk</h2>
+    <div class="study-desk">
+        <div class="desk-leg leg-left"></div>
+        <div class="desk-leg leg-right"></div>
+        <div class="laptop"></div>
+        <div class="coffee-cup"></div>
+        <div class="notebook"></div>
+        <div class="desk-lamp">
+            <div class="lamp-head"></div>
+            <div class="lamp-arm"></div>
+            <div class="lamp-base"></div>
+        </div>
+    </div>
+
+    <!-- PART III: Float Layout -->
+    <h2 class="section-title">Part III: Float Layout Sections</h2>
+    <div class="float-wrapper">
+        <div class="float-left-col">
+            <h3>👤 About us</h3>
+            <p>we are student learning web development and CSS styling. I enjoy creating designs that look clean, organized, and visually appealing while following proper coding standards.</p>
+        </div>
+        <div class="float-right-col">
+            <h3>✨ Favorite Quote</h3>
+            <p>"Design is not just what it looks like and feels like. Design is how it works." — Steve Jobs</p>
+        </div>
+    </div>
+
+    <!-- PART IV: Z-Index Challenge -->
+    <h2 class="section-title">Part IV: Z‑Index Challenge</h2>
+    <div class="z-container">
+        <div class="z-box box-1">z-index: 1</div>
+        <div class="z-box box-2">z-index: 5</div>
+        <div class="z-box box-3">z-index: 10</div>
+    </div>
+    <p class="z-note">💡 The purple box sits on top because it has the highest z‑index value.</p>
+
+    <!-- Spacer -->
+    <div class="scroll-spacer">⬇️ Scroll down — Header stays fixed!</div>
+
+    <!-- ========== PART V: Reflection Answers ========== -->
+    <h2 class="section-title">Part V: Reflection</h2>
+    <div style="background:white; padding:25px; border-radius:12px; box-shadow:0 8px 16px rgba(0,0,0,0.1); width:90%; margin:0 auto;">
+        <p><strong>1. Which CSS property was the easiest to use?</strong><br>
+        Float layout was the easiest — it simply shifts elements left or right and is straightforward to understand and apply.</p>
+
+        <p><strong>2. Which property was the most challenging?</strong><br>
+        Absolute positioning was trickier — it requires careful measurement and depends entirely on having a correctly set relative parent container.</p>
+
+        <p><strong>3. Where can sticky positioning be useful in real websites?</strong><br>
+        Navigation bars, headers, or menus that users need visible at all times while scrolling through long pages or articles.</p>
+
+        <p><strong>4. What happens if z‑index is removed?</strong><br>
+        Elements stack in their original HTML order: elements written later in the code appear on top, and you lose control over layering.</p>
+
+        <p><strong>5. Why is relative positioning important when using absolute positioning?</strong><br>
+        Absolute elements position themselves relative to the nearest positioned ancestor. Without a relative parent, they align to the whole page instead of your intended container.</p>
+    </div>
+</body>
+</html>
+<body>
+The content of the body element is displayed in your browser.
+</body>
+
+</html>
+Compose
+Write to Cyril Jane Juntilla

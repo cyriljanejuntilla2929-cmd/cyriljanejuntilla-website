@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Marigold</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 0;
+    background: #f2f6ff;
+}
+
+/* Header */
+header {
+    background: #4a90e2;
+    color: marigold;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Navigation */
+nav {
+    background: #333;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: #4a90e2;
+}
+
+/* Sections */
+section {
+    padding: 20px;
+}
+
+/* Rules card */
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #4a90e2;
+    color: white;
+}
+
+/* Gallery */
+.gallery {
+    display: flex;
+    gap: 10px;
+}
+
+.box {
+    flex: 1;
+    height: 100px;
+    background: #cce0ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background: #333;
+    color: white;
+    padding: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Marigold</h1>
+</header>
+
+<nav>
+    <a href="#rules">Rules</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#gallery">Gallery</a>
+</nav>
+
+<section id="rules">
+    <h2>Classroom Rules</h2>
+    <div class="card">
+        <ul>
+            <li>Be kind to everyone</li>
+            <li>Keep the classroom clean</li>
+      <li>always wear your complete uniform</li>
+            <li>Listen to the teacher</li>
+            <li>Do homework on time</li>
+        </ul>
+    </div>
+</section>
+
+<section id="schedule">
+    <h2>Daily Schedule</h2>
+    <table>
+        <tr>
+            <th>Time</th>
+            <th>Subject</th>
+        </tr>
+        <tr>
+            <td>8:00 - 9:00</td>
+            <td>java</td>
+        </tr>
+        <tr>
+            <td>9:00 - 10:00</td>
+            <td>recess</td>
+        </tr>
+        <tr>
+            <td>10:00 - 11:00</td>
+            <td>english</td>
+        </tr>
+    </table>
+</section>
+
+<section id="gallery">
+    <h2>Classroom Gallery</h2>
+    <div class="gallery">
+        <div class="box">Image 1</div>
+        <div class="box">Image 2</div>
+        <div class="box">Image 3</div>
+    </div>
+</section>
+
+<footer>
+    <p>Marigold Website © 2026</p>
+</footer>
+
+</body>
+</html>

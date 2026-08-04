@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculator Folder</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4b0f18,#6e1b27,#8b2635);
+    height:100vh;
+    overflow:hidden;
+}
+
+/* Folder Position (Upper Left) */
+.container{
+    position:absolute;
+    top:40px;
+    left:40px;
+}
+
+/* Folder Design */
+.folder{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-decoration:none;
+    color:white;
+    padding:20px;
+    border-radius:18px;
+    transition:all .4s ease;
+}
+
+.folder img{
+    width:120px;
+    height:120px;
+    transition:all .4s ease;
+}
+
+.folder p{
+    margin-top:10px;
+    font-size:20px;
+    font-weight:bold;
+    color:white;
+    transition:.4s;
+}
+
+/* Hover Effect */
+.folder:hover{
+    background:#8b2635;
+    transform:translateY(-8px) scale(1.08);
+    box-shadow:0 15px 35px rgba(75,15,24,.45);
+}
+
+.folder:hover img{
+    transform:scale(1.12);
+}
+
+.folder:hover p{
+    color:#ffd6dc;
+    letter-spacing:1px;
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+   <a href="calculator.html"class="calculator folder">
+        <img src="https://cdn-icons-png.flaticon.com/512/716/716784.png" alt="Calculator Folder">
+        <p>Calculator</p>
+<a href="MINI STUDY ROOM.html"class="calculator folder">
+    <img src="https://cdn-icons-png.flaticon.com/512/716/716784.png" alt="Calculator Folder">
+        <p>Mini Study Room</p>
+</div>
+
+</body>
+</html>

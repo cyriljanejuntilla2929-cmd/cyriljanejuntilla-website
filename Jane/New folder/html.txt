@@ -1,0 +1,1191 @@
+html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Princess Nina S. Mendoza | Portfolio</title>
+
+    <style>
+
+        /* =========================
+           RESET
+        ========================= */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f8f1f2;
+            color: #333;
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+
+        /* =========================
+           CONTAINER
+        ========================= */
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+
+        /* =========================
+           HEADER
+        ========================= */
+
+        header {
+            background: linear-gradient(
+                135deg,
+                #4b0f18,
+                #6e1b27,
+                #8b2635
+            );
+
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        header h1 {
+            font-size: 55px;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        header .subtitle {
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+
+
+        /* =========================
+           NAVIGATION
+        ========================= */
+
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        nav a {
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+
+            padding: 10px 20px;
+
+            border: 1px solid rgba(255,255,255,0.6);
+            border-radius: 30px;
+
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: white;
+            color: #6e1b27;
+            transform: translateY(-3px);
+        }
+
+
+        /* =========================
+           SECTIONS
+        ========================= */
+
+        section {
+            padding: 80px 0;
+        }
+
+        section:nth-child(even) {
+            background-color: white;
+        }
+
+        section h2 {
+            text-align: center;
+            color: #6e1b27;
+            font-size: 40px;
+            margin-bottom: 40px;
+        }
+
+
+        /* =========================
+           ABOUT ME
+        ========================= */
+
+        #about {
+            background-color: white;
+        }
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 60px;
+        }
+
+        .about-image {
+            width: 300px;
+            min-width: 300px;
+        }
+
+        .about-image img {
+            width: 300px;
+            height: 300px;
+
+            object-fit: cover;
+
+            border-radius: 50%;
+
+            border: 8px solid #8b2635;
+
+            box-shadow:
+                0 15px 35px rgba(75, 15, 24, 0.25);
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text h3 {
+            color: #6e1b27;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .about-text p {
+            color: #555;
+            margin-bottom: 18px;
+            text-align: left;
+        }
+
+
+        /* =========================
+           CALCULATOR BUTTON
+        ========================= */
+
+        .calculator-button {
+            display: inline-block;
+
+            margin-top: 10px;
+
+            padding: 13px 25px;
+
+            background: linear-gradient(
+                135deg,
+                #6e1b27,
+                #8b2635
+            );
+
+            color: white !important;
+
+            border-radius: 30px;
+
+            font-weight: bold;
+
+            box-shadow:
+                0 8px 20px rgba(75, 15, 24, 0.20);
+
+            transition: 0.3s;
+        }
+
+        .calculator-button:hover {
+            transform: translateY(-5px);
+
+            background: linear-gradient(
+                135deg,
+                #4b0f18,
+                #6e1b27
+            );
+
+            box-shadow:
+                0 12px 25px rgba(75, 15, 24, 0.30);
+        }
+
+
+        /* =========================
+           VIDEO
+        ========================= */
+
+        .video-section {
+            margin-top: 60px;
+            text-align: center;
+        }
+
+        .video-section h3 {
+            color: #6e1b27;
+            font-size: 25px;
+            margin-bottom: 20px;
+        }
+
+        video {
+            width: 100%;
+            max-width: 750px;
+
+            border-radius: 18px;
+
+            border: 5px solid #8b2635;
+
+            box-shadow:
+                0 15px 35px rgba(75, 15, 24, 0.2);
+        }
+
+
+        /* =========================
+           GALLERY
+        ========================= */
+
+        #gallery {
+            background-color: #f8f1f2;
+        }
+
+        .gallery-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 25px;
+
+            max-width: 1000px;
+
+            margin: auto;
+        }
+
+        .gallery-item {
+            background-color: white;
+
+            padding: 12px;
+
+            border-radius: 18px;
+
+            border: 2px solid #ead3d6;
+
+            box-shadow:
+                0 8px 25px rgba(75, 15, 24, 0.10);
+
+            overflow: hidden;
+
+            transition: 0.3s;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-8px);
+
+            border-color: #8b2635;
+
+            box-shadow:
+                0 15px 35px rgba(75, 15, 24, 0.18);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 260px;
+
+            object-fit: cover;
+
+            border-radius: 12px;
+
+            display: block;
+        }
+
+        .gallery-caption {
+            text-align: center;
+
+            padding: 15px 5px 8px;
+
+            color: #6e1b27;
+
+            font-weight: bold;
+
+            font-size: 17px;
+        }
+
+
+        /* =========================
+           SKILLS
+        ========================= */
+
+        #skills {
+            background-color: white;
+        }
+
+        .skills {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .skill {
+            margin-bottom: 30px;
+        }
+
+        .skill-name {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+
+        .skill-name h3 {
+            font-size: 17px;
+            color: #444;
+        }
+
+        .skill-name span {
+            color: #6e1b27;
+            font-weight: bold;
+        }
+
+        .progress {
+            width: 100%;
+            height: 12px;
+
+            background-color: #ead3d6;
+
+            border-radius: 20px;
+
+            overflow: hidden;
+        }
+
+        .progress-bar {
+            height: 100%;
+
+            background: linear-gradient(
+                90deg,
+                #4b0f18,
+                #6e1b27,
+                #9b3040
+            );
+
+            border-radius: 20px;
+        }
+
+        .html {
+            width: 90%;
+        }
+
+        .css {
+            width: 85%;
+        }
+
+        .javascript {
+            width: 70%;
+        }
+
+
+        /* =========================
+           HOBBIES
+        ========================= */
+
+        #hobbies {
+            background-color: #f8f1f2;
+        }
+
+        .hobbies-grid {
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 25px;
+
+            max-width: 1000px;
+
+            margin: auto;
+        }
+
+        .hobby {
+            background-color: white;
+
+            text-align: center;
+
+            padding: 35px 25px;
+
+            border-radius: 18px;
+
+            border-top: 5px solid #8b2635;
+
+            box-shadow:
+                0 8px 25px rgba(75, 15, 24, 0.10);
+
+            transition: 0.3s;
+        }
+
+        .hobby:hover {
+            transform: translateY(-7px);
+
+            box-shadow:
+                0 15px 30px rgba(75, 15, 24, 0.15);
+        }
+
+        .hobby-icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .hobby h3 {
+            color: #6e1b27;
+            margin-bottom: 10px;
+        }
+
+        .hobby p {
+            color: #666;
+        }
+
+
+        /* =========================
+           CONTACT
+        ========================= */
+
+        #contact {
+            background-color: white;
+            text-align: center;
+        }
+
+        .contact-box {
+            max-width: 650px;
+
+            margin: auto;
+
+            background-color: #f8f1f2;
+
+            padding: 40px;
+
+            border-radius: 20px;
+
+            border: 2px solid #ead3d6;
+
+            box-shadow:
+                0 8px 25px rgba(75, 15, 24, 0.10);
+        }
+
+        .contact-box h3 {
+            color: #6e1b27;
+
+            font-size: 25px;
+
+            margin-bottom: 20px;
+        }
+
+        .contact-box p {
+            margin-bottom: 15px;
+            color: #555;
+        }
+
+        .contact-box a {
+            color: #6e1b27;
+            font-weight: bold;
+        }
+
+        .contact-box a:hover {
+            color: #9b3040;
+            text-decoration: underline;
+        }
+
+
+        /* =========================
+           BUTTON
+        ========================= */
+
+        .button {
+            display: inline-block;
+
+            margin-top: 20px;
+
+            padding: 12px 25px;
+
+            background-color: #6e1b27;
+
+            color: white !important;
+
+            border-radius: 30px;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        .button:hover {
+            background-color: #4b0f18;
+
+            transform: translateY(-3px);
+
+            text-decoration: none !important;
+        }
+
+
+        /* =========================
+           FOOTER
+        ========================= */
+
+        footer {
+            background-color: #350b12;
+
+            color: white;
+
+            text-align: center;
+
+            padding: 40px 20px;
+        }
+
+        footer h3 {
+            color: #e6aab2;
+
+            font-size: 25px;
+
+            margin-bottom: 10px;
+        }
+
+        footer p {
+            color: #ddd;
+            margin-bottom: 8px;
+        }
+
+        .social-links {
+            margin: 20px 0;
+        }
+
+        .social-links a {
+            display: inline-block;
+
+            color: white;
+
+            margin: 5px 10px;
+
+            padding: 7px 15px;
+
+            border: 1px solid #c97883;
+
+            border-radius: 20px;
+
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            background-color: #c97883;
+            color: #350b12;
+        }
+
+
+        /* =========================
+           RESPONSIVE DESIGN
+        ========================= */
+
+        @media (max-width: 800px) {
+
+            header h1 {
+                font-size: 40px;
+            }
+
+            header .subtitle {
+                font-size: 17px;
+            }
+
+            .about-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .about-image {
+                width: 250px;
+                min-width: 250px;
+            }
+
+            .about-image img {
+                width: 250px;
+                height: 250px;
+            }
+
+            .about-text p {
+                text-align: center;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .hobbies-grid {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+
+        @media (max-width: 500px) {
+
+            section {
+                padding: 60px 0;
+            }
+
+            section h2 {
+                font-size: 32px;
+            }
+
+            header {
+                padding: 60px 15px;
+            }
+
+            header h1 {
+                font-size: 34px;
+            }
+
+            nav a {
+                font-size: 14px;
+                padding: 8px 13px;
+            }
+
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-item img {
+                height: 300px;
+            }
+
+            .contact-box {
+                padding: 25px 20px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================
+         HEADER
+    ====================================== -->
+
+    <header>
+
+        <div class="container">
+
+            <h1>
+                My Portfolio
+            </h1>
+
+            <p class="subtitle">
+                Beginner HTML Learner &amp; Web Creator
+            </p>
+
+            <nav>
+
+                <a href="#about">
+                    About
+                </a>
+
+                <a href="#gallery">
+                    Gallery
+                
+                </a>
+
+                <a href="#skills">
+                    Skills
+                </a>
+
+                <a href="#hobbies">
+                    Hobbies
+                </a>
+
+                <a href="#contact">
+                    Contact
+                </a>
+
+                <!-- CALCULATOR FOLDER LINK -->
+
+                <a href="Untitled-1.html">
+                     My Folder
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- =====================================
+         ABOUT ME
+    ====================================== -->
+
+    <section id="about">
+
+        <div class="container">
+
+            <h2>
+                About Me
+            </h2>
+
+
+            <div class="about-content">
+
+
+                <div class="about-image">
+
+                    <img
+                        src="photo/ninas.jpg"
+                        alt="Princess Nina S. Mendoza">
+
+                </div>
+
+
+                <div class="about-text">
+
+                    <h3>
+                        Hello! I'm Princess Nina S. Mendoza.
+                    </h3>
+
+
+                    <p>
+                        Hello! I'm Princess Nina S. Mendoza from
+                        Sambuokan Village, Brgy. Dahican, Mati City,
+                        Philippines. I'm passionate about learning
+                        HTML and web design.
+                    </p>
+
+
+                    <p>
+                        I love music (Justin Bieber, Lauv, LANY)
+                        and exploring creative ideas.
+                    </p>
+
+
+                    <p>
+                        I started learning HTML to build my own
+                        websites and share my creativity online.
+                        My dream is to grow into a confident web
+                        developer and inspire others to learn
+                        coding too.
+                    </p>
+
+
+                    <!-- MY Folder BUTTON -->
+
+                    <a
+                        href="calculator2/Untitled-1.html"
+                        class="calculator-button">
+                        
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- VIDEO -->
+
+            <div class="video-section">
+
+                <h3>
+                    My Video
+                </h3>
+
+                <video controls>
+
+                    <source
+                        src="video/guitar.mp4"
+                        type="video/mp4">
+
+                    Your browser does not support video.
+
+                </video>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         MY GALLERY
+    ====================================== -->
+
+    <section id="gallery">
+
+        <div class="container">
+
+            <h2>
+                My Gallery
+            </h2>
+
+
+            <div class="gallery-grid">
+
+
+                <div class="gallery-item">
+
+                    <img
+                        src="photo/ninya1.jpg"
+                        alt="Gallery Image 1">
+
+                    <div class="gallery-caption">
+                        My Gallery 01
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-item">
+
+                    <img
+                        src="photo/ninya2.jpg"
+                        alt="Gallery Image 2">
+
+                    <div class="gallery-caption">
+                        My Gallery 02
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-item">
+
+                    <img
+                        src="photo/ninya3.jpg"
+                        alt="Gallery Image 3">
+
+                    <div class="gallery-caption">
+                        My Gallery 03
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-item">
+
+                    <img
+                        src="photo/ninya4.jpg"
+                        alt="Gallery Image 4">
+
+                    <div class="gallery-caption">
+                        My Gallery 04
+                    </div>
+
+                </div>
+
+
+                <div class="gallery-item">
+
+                    <img
+                        src="photo/ninya5.jpg"
+                        alt="Gallery Image 5">
+
+                    <div class="gallery-caption">
+                        My Gallery 05
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         MY SKILLS
+    ====================================== -->
+
+    <section id="skills">
+
+        <div class="container">
+
+            <h2>
+                My Skills
+            </h2>
+
+
+            <div class="skills">
+
+
+                <div class="skill">
+
+                    <div class="skill-name">
+
+                        <h3>
+                            HTML
+                        </h3>
+
+                        <span>
+                            90%
+                        </span>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div class="progress-bar html"></div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <div class="skill-name">
+
+                        <h3>
+                            CSS
+                        </h3>
+
+                        <span>
+                            85%
+                        </span>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div class="progress-bar css"></div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="skill">
+
+                    <div class="skill-name">
+
+                        <h3>
+                            JavaScript
+                        </h3>
+
+                        <span>
+                            70%
+                        </span>
+
+                    </div>
+
+                    <div class="progress">
+
+                        <div class="progress-bar javascript"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         MY HOBBIES
+    ====================================== -->
+
+    <section id="hobbies">
+
+        <div class="container">
+
+            <h2>
+                My Hobbies
+            </h2>
+
+
+            <div class="hobbies-grid">
+
+
+                <div class="hobby">
+
+                    <div class="hobby-icon">
+                        🍳
+                    </div>
+
+                    <h3>
+                        Cooking
+                    </h3>
+
+                    <p>
+                        I enjoy cooking and trying different
+                        recipes during my free time.
+                    </p>
+
+                </div>
+
+
+                <div class="hobby">
+
+                    <div class="hobby-icon">
+                        💻
+                    </div>
+
+                    <h3>
+                        Coding
+                    </h3>
+
+                    <p>
+                        I enjoy practicing coding and learning
+                        more about HTML and web design.
+                    </p>
+
+                </div>
+
+
+                <div class="hobby">
+
+                    <div class="hobby-icon">
+                        💄
+                    </div>
+
+                    <h3>
+                        Make-up
+                    </h3>
+
+                    <p>
+                        I enjoy make-up and exploring creative
+                        looks during my free time.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         CONTACT ME
+    ====================================== -->
+
+    <section id="contact">
+
+        <div class="container">
+
+            <h2>
+                Contact Me
+            </h2>
+
+
+            <div class="contact-box">
+
+                <h3>
+                    Let's Connect!
+                </h3>
+
+
+                <p>
+
+                    <strong>Email:</strong><br>
+
+                    <a href="mailto:sapinimendozaprincessnina@gmail.com">
+
+                        sapinimendozaprincessnina@gmail.com
+
+                    </a>
+
+                </p>
+
+
+                <p>
+
+                    <strong>Facebook:</strong><br>
+
+                    Princess Nina S. Mendoza
+
+                </p>
+
+
+                <p>
+
+                    <strong>Instagram:</strong><br>
+
+                    _ynnambm
+
+                </p>
+
+
+                <a
+                    href="mailto:sapinimendozaprincessnina@gmail.com"
+                    class="button">
+
+                    Send Me a Message
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer>
+
+        <div class="container">
+
+            <h3>
+                Princess Nina S. Mendoza
+            </h3>
+
+            <p>
+                Grade 12 ICT Programming Student
+            </p>
+
+
+            <div class="social-links">
+
+                <a href="#">
+                    Facebook
+                </a>
+
+                <a href="#">
+                    Instagram
+                </a>
+
+                <a href="#">
+                    TikTok
+                </a>
+
+            </div>
+
+
+            <p>
+                © 2026 Princess Nina S. Mendoza.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+</body>
+
+</html>
+```
